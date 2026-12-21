@@ -16,6 +16,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "pytest",
+    "ruff",
     "jupyterlab",
 ]
 
@@ -29,3 +30,17 @@ packages = ["src/datalab"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-ra"
+
+[tool.ruff]
+line-length = 88
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E", "F", "W",   # pycodestyle + pyflakes
+    "I",             # import sorting
+    "B",             # likely bugs (flake8-bugbear)
+    "UP",            # modernize syntax
+    "NPY",           # NumPy gotchas
+    "PD",            # pandas gotchas
+]
