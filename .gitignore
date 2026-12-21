@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project-specific: data and ML outputs ---
+# Data is never committed; document how to get it in data/README.md instead.
+data/*
+!data/README.md
+models/*.pt
+mlruns/
+
+# OS
+.DS_Store
