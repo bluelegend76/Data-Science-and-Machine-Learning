@@ -7,6 +7,9 @@
 3. Open a pull request. CI must pass, and the other person reviews.
 4. **Squash-merge.** `main` keeps one meaningful commit per change.
 
+`main` is protected: nothing is pushed to it directly. Every change goes through
+a pull request, and the `check` CI job must pass before the squash button works.
+
 The squash commit message follows
 [Conventional Commits](https://www.conventionalcommits.org/):
 `feat:`, `fix:`, `docs:`, `build:`, `ci:`, `test:`, `refactor:`, `chore:`.
