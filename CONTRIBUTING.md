@@ -24,6 +24,13 @@ This installs pinned dependencies and the pre-commit hooks. The hooks run
 Ruff and strip notebook outputs on every commit; if one modifies a file, stage
 it again and recommit.
 
+### With Nix (optional)
+
+`flake.nix` provides Python 3.13, uv, make and git, pinned by `flake.lock`. Python
+packages still come from `uv.lock`. With direnv: run `direnv allow` once in the
+clone. Without it: `nix develop`. Then `make setup` as above. Personal additions
+go in `.envrc.local` (untracked). Not using Nix? Ignore `flake.nix` and `.envrc`.
+
 ## Day to day
 
 ```sh

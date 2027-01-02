@@ -226,3 +226,9 @@ mlruns/
 
 # OS
 .DS_Store
+
+# direnv: the shared .envrc is committed (it only loads the flake); personal
+# additions go in .envrc.local, which stays untracked.
+!.envrc
+.direnv/
+.envrc.local
