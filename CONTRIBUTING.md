@@ -40,3 +40,8 @@ uv add --dev <pkg>
   import from the package instead of copying code.
 - Never commit data or model files; document how to get them instead.
 - Set random seeds and keep hyperparameters in `configs/`.
+
+## Optional: Hy
+
+The `hy` dependency group (Hy and hyrule) is opt-in and not installed by default.
+Install it with `uv sync --group hy`; use `uv run --group hy ...` for one-off commands.
